@@ -1,0 +1,12 @@
+{
+  "dot_kahan": {
+    "prefix": "dot_kahan",
+    "body": "dot_kahan(${1:left}, ${2:right})",
+    "description": "Dot Kahan \u00b7 Accumulate a dot product with compensated summation for bounded finite inputs. Mismatched arrays return zero."
+  },
+  "Import dot_kahan": {
+    "prefix": "use_dot_kahan",
+    "body": "use vendor::dot_kahan::dot_kahan;",
+    "description": "Import the installed Dot Kahan module"
+  }
+}

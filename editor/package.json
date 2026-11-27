@@ -1,0 +1,28 @@
+{
+  "name": "blyx-dot-kahan",
+  "displayName": "Dot Kahan for Blyx",
+  "publisher": "RahulChaube",
+  "version": "0.1.1",
+  "description": "Accumulate a dot product with compensated summation for bounded finite inputs. Mismatched arrays return zero.",
+  "license": "MIT",
+  "engines": {
+    "vscode": "^1.85.0"
+  },
+  "categories": [
+    "Snippets"
+  ],
+  "icon": "icon.png",
+  "homepage": "https://nest.blyx-lang.space/packages/dot_kahan.html",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Rahulchaube1/blyx-dot-kahan.git"
+  },
+  "contributes": {
+    "snippets": [
+      {
+        "language": "blyx",
+        "path": "./snippets.json"
+      }
+    ]
+  }
+}
