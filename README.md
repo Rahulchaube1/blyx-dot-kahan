@@ -6,6 +6,9 @@ Accumulate a dot product with compensated summation for bounded finite inputs. M
 
 Scientific and numerical methods · library · 0.1.1
 
+<!-- blyx-repository-traffic -->
+[![GitHub views, clones, stars and forks for blyx-dot-kahan](https://raw.githubusercontent.com/Rahulchaube1/blyxxxx/refs/heads/codex/github-traffic/cards/blyx-dot-kahan.svg)](https://github.com/Rahulchaube1/blyxxxx/blob/codex/github-traffic/README.md#blyx-dot-kahan)
+
 ## Function
 
 ```blyx
